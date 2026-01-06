@@ -10,6 +10,46 @@ import Publications from "./components/Publications";
 
 const PROJECTS = [
   {
+    name: "⚙️ Optimizing YOLOv8 and SORT for Real-Time Automotive Perception",
+    desc: "A deep dive into optimizing a full-stack perception engine using YOLOv8 and SORT, achieving 127 FPS through TensorRT and FP16 quantization.",
+    languages: [
+      {
+        name: "python",
+        libraries: ["pytorch", "open_cv", "numpy"],
+      },
+    ],
+    links: [
+      {
+        type: "github",
+        url: "https://github.com/trujilloRJ/optimize_perception_pipeline",
+      },
+      {
+        type: "blog",
+        url: "https://blogjtr.com/posts/optimizing-perception/",
+      },
+    ],
+  },
+  {
+    name: "🛤️ Road segmentation with U-Net from monocular camera",
+    desc: "This post explores road segmentation using a U-Net architecture trained on monocular images from the KITTI dataset. The task focuses on identifying drivable areas from RGB inputs, a challenge due to lighting, shadows, and variable road conditions. I detail the model architecture, training strategies, and key hyperparameters such as learning rate selection and loss functions.",
+    languages: [
+      {
+        name: "python",
+        libraries: ["pytorch", "open_cv", "numpy"],
+      },
+    ],
+    links: [
+      {
+        type: "github",
+        url: "https://github.com/trujilloRJ/lane-detection",
+      },
+      {
+        type: "blog",
+        url: "https://blogjtr.com/posts/road-detection/",
+      },
+    ],
+  },
+  {
     name: "🤖 Camera-based object tracking: An implementation of SORT algorithm",
     desc: "A SORT-based object tracking framework for monocular camera sensors in an automotive environment. Tested against KITTI benchmark.",
     languages: [
@@ -137,7 +177,14 @@ const PROJECTS = [
 
 const BACKGROUND = [
   {
-    time: "April 2023 - Present",
+    time: "October 2025 - Present",
+    title: "Senior Engineer - Perception and Tracking",
+    location: "Magna Electronics GmbH, Munich, Germany",
+    description:
+      "Full development lifecycle of production-grade radar and LiDAR perception stacks, from prototyping advanced tracking and segmentation algorithms to deploying them on resource-constrained embedded hardware. By implementing a mix of classical estimation filters and deep learning models, delivering high-performance solutions for object detection, free space estimation, and automated labeling.",
+  },
+  {
+    time: "April 2023 - October 2025",
     title: "Radar Feature Developer - Tracking",
     location: "Magna Electronics GmbH, Munich, Germany",
     description:
