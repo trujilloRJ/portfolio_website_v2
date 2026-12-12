@@ -3,8 +3,8 @@ import PixelSprite from "./pixel/PixelSprite";
 import { CHIP } from "./pixel/sprites";
 
 const SECTIONS = [
-  { id: "projects", label: "Projects" },
   { id: "experience", label: "Experience" },
+  { id: "projects", label: "Projects" },
   { id: "publications", label: "Publications" },
   { id: "contact", label: "Contact" },
 ];

@@ -16,13 +16,13 @@ function App() {
       <Section>
         <Hero />
       </Section>
-      <Section id="projects">
-        <SectionHeader label="Projects" />
-        <Projects projects={PROJECTS} />
-      </Section>
       <Section id="experience">
         <SectionHeader label="Experience" />
         <Background background={BACKGROUND} />
+      </Section>
+      <Section id="projects">
+        <SectionHeader label="Projects" />
+        <Projects projects={PROJECTS} />
       </Section>
       <Section id="publications">
         <SectionHeader label="Publications" />

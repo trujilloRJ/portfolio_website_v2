@@ -1,10 +1,10 @@
 export const HERO = {
   name: "Javier Trujillo",
-  title: "PhD Radar and Remote Sensing",
-  heading: "Welcome to my",
-  headingAccent: "portfolio website",
+  title: "Senior AI/ML Engineer",
+  heading: "I make LLMs",
+  headingAccent: "smaller, faster and cheaper",
   intro:
-    "A collection of my personal projects and information about my skills and background experience.",
+    "Senior AI/ML Engineer with 8 years of experience in machine learning. At Ora Computing I work on quantization (from PTQ to QAT), knowledge distillation and evaluation harnesses for compressed models on coding and agentic tasks. Before that, I built radar-based deep-learning perception for automotive hardware at Magna Electronics and completed a PhD in radar signal processing at Sapienza University of Rome.",
   photo: "/trujillo.jpg",
 };
 
@@ -141,30 +141,6 @@ export const PROJECTS = [
   //     },
   //   ],
   // },
-  {
-    name: "Corona Stats",
-    desc: "A dashboard-like website that provides statistics about the world COVID-19 pandemic situation. With daily updates, the website allows quick access to your country's data using IP recognition as well as a comparison between multiple countries.",
-    languages: [
-      {
-        name: "python",
-        libraries: ["pandas", "numpy"],
-      },
-      {
-        name: "js",
-        libraries: ["angular", "node"],
-      },
-    ],
-    links: [
-      {
-        type: "github",
-        url: "https://github.com/trujilloRJ/coronaStats",
-      },
-      {
-        type: "website",
-        url: "https://www.virusdata.dev/home",
-      },
-    ],
-  },
   // {
   //   name: "Cambrer",
   //   desc: "A web application designed to facilitate a restaurant's daily operations. Focused on the Argentinian market, it includes many features such as a digital menu accessible by QR scansion, table monitoring, and order status. The code cannot be shared due to legal issues.",
@@ -185,18 +161,25 @@ export const PROJECTS = [
 
 export const BACKGROUND = [
   {
-    time: "October 2025 - Present",
+    time: "November 2026 - Present",
+    title: "Senior AI/ML Engineer - Quantization and Training",
+    location: "Ora Computing, Munich, Germany",
+    description:
+      "Compressed LLMs and the methods behind them, to cut inference cost without losing quality. Quantization: trellis-coded quantization with incoherent processing, floating-point and GGUF formats (uniform and mixed-precision), and a training and distillation framework that recovers accuracy at low bit-widths without full fine-tuning. Post-training: on-policy self-distillation that compresses reasoning traces, so models reason more concisely and cost less to run, on distributed training architectures that use GPUs efficiently. Evaluation: a benchmark framework for coding and agentic tasks that checks every compressed model against its baseline.",
+  },
+  {
+    time: "April 2023 - November 2026",
     title: "Senior Engineer - Perception and Tracking",
     location: "Magna Electronics GmbH, Munich, Germany",
     description:
       "Full development lifecycle of production-grade radar and LiDAR perception stacks, from prototyping advanced tracking and segmentation algorithms to deploying them on resource-constrained embedded hardware. By implementing a mix of classical estimation filters and deep learning models, delivering high-performance solutions for object detection, free space estimation, and automated labeling.",
   },
   {
-    time: "April 2023 - October 2025",
-    title: "Radar Feature Developer - Tracking",
-    location: "Magna Electronics GmbH, Munich, Germany",
+    time: "June 2025 - April 2026",
+    title: "Senior AI Consultant (Freelance)",
+    location: "Aqmen AI, Remote",
     description:
-      "Design and evaluation of algorithms for tracking extended targets in automotive applications. Assessment of multiple filters and measurement models for improved performance with minimal computational cost. Full collaboration with the signal processing team to improve detection quality and overall performance.",
+      "Development of an agentic AI application that automates complex market sizing tasks for business analysts. A production-ready RAG system in Python with LangChain and LangGraph that ingests and queries knowledge bases from PDF and Excel files, and an evaluation pipeline in LangSmith that tests prompts, monitors agent behavior and improves performance in production.",
   },
   {
     time: "November 2019 - March 2023",
