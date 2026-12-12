@@ -1,3 +1,19 @@
+export const HERO = {
+  name: "Javier Trujillo",
+  title: "PhD Radar and Remote Sensing",
+  heading: "Welcome to my",
+  headingAccent: "portfolio website",
+  intro:
+    "A collection of my personal projects and information about my skills and background experience.",
+  photo: "/trujillo.jpg",
+};
+
+export const LINKS = [
+  { type: "github", url: "https://github.com/trujilloRJ" },
+  { type: "linkedin", url: "https://www.linkedin.com/in/javier-trujillo-rodriguez/" },
+  { type: "blog", url: "https://blogjtr.com/" },
+];
+
 export const PROJECTS = [
   {
     name: "⚙️ Optimizing YOLOv8 and SORT for Real-Time Automotive Perception",

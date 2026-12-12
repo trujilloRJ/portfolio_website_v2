@@ -2,6 +2,7 @@ import React from "react";
 import Background from "./components/Background";
 import ContactMe from "./components/ContactMe";
 import Hero from "./components/Hero";
+import Nav from "./components/Nav";
 import Projects from "./components/Projects";
 import Section from "./components/Section";
 import SectionHeader from "./components/SectionHeader";
@@ -10,23 +11,24 @@ import { BACKGROUND, PROJECTS, PUBLICATIONS } from "./content";
 
 function App() {
   return (
-    <main>
+    <main id="top">
+      <Nav />
       <Section>
         <Hero />
       </Section>
-      <Section>
+      <Section id="projects">
         <SectionHeader label="Projects" />
         <Projects projects={PROJECTS} />
       </Section>
-      <Section>
+      <Section id="experience">
         <SectionHeader label="Experience" />
         <Background background={BACKGROUND} />
       </Section>
-      <Section>
+      <Section id="publications">
         <SectionHeader label="Publications" />
         <Publications publications={PUBLICATIONS} />
       </Section>
-      <Section>
+      <Section id="contact">
         <ContactMe />
       </Section>
     </main>
