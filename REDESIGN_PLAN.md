@@ -1,0 +1,90 @@
+# Redesign: minimal + pixel art
+
+Context: restyle the portfolio with a minimal layout and pixel-art accents, inspired by
+[pre-stealth.com](https://pre-stealth.com/). The content (projects, experience, publications, contact)
+does not change in this branch. Branch: `feature/pixel-redesign`. Code: `src/App.js` (content and layout),
+`src/components/*` (sections), `tailwind.config.js`.
+
+## What we take from the reference
+
+- Warm, light background (cream, about `#F6E7E0`) and a lot of empty space.
+- Three typefaces with clear roles: a large serif for headings, with italic for emphasis (Instrument Serif),
+  a sans-serif for body text (Inter), and a small uppercase monospace font for labels and dates.
+- Pixel art only in the graphics: a large illustrated scene, a pixelated avatar, and progress bars made of square blocks.
+  The text and cards stay clean and modern.
+- Interactive scene: when you hover over a person, it shows a thin orange bounding box with a short label.
+- White cards with large rounded corners and a soft shadow. Inside, the rows have a monospace date on the left.
+- A floating pill-shaped navigation bar at the top.
+
+What we do not copy: their illustrations, brand, logo or text. We draw our own art.
+
+## Decisions
+
+- D1: Keep the stack (Create React App, Tailwind 3). A redesign and a build-tool migration in one branch are hard
+  to review. A move to Vite can be a separate branch later.
+- D2: Put design tokens in `tailwind.config.js`: colors, font families and a pixel shadow utility. Do not use
+  hex values in components. This replaces `src/utils/constants.js`.
+- D3: Draw pixel art as code. One `PixelSprite` component reads a small character grid and a palette, and renders
+  an SVG with `shape-rendering="crispEdges"`. All sprites and the hero scene use it. With this approach the art
+  stays sharp at all sizes, weighs a few kB and can be changed in a text editor.
+- D4: The redesign gives new styles to the existing components. It does not add new components for the same
+  purpose. Delete the unused `src/components/SVG/*` and the unused `foto_02.jpeg`, `Badge` colors and
+  `PButton` styles that the new look replaces.
+- D5: The hero art is a simple AI scene that we draw as code (D3): a small pixel neural network. A token pulse
+  moves from layer to layer, and the output shows a predicted token with its probability. When you hover over a
+  node, it shows a thin box with a label (`layer 2 · unit 4`). This is the same interaction as the reference.
+  The scene is deliberately simple, because the content will change later.
+- D6: Light theme only. Dark mode can come after the content work.
+- D7: Use a monospace font for labels and dates, and no pixel font. Pixels are only in the graphics.
+- D8: Move the content arrays (`PROJECTS`, `BACKGROUND`, `PUBLICATIONS`) from `App.js` to `src/content.js`.
+
+## Steps
+
+### 1. Design tokens, base styles and content file
+- Change: move the content arrays to `src/content.js` (D8). `tailwind.config.js` (colors `cream`, `ink`, `accent`; fonts `serif`, `sans`, `mono`; pixel shadow),
+  `public/index.html` (load the fonts), `src/index.css` (base background and text colors, remove Montserrat),
+  `src/components/Section.js` (spacing). Extend the existing config. Remove `utils/constants.js`.
+- Acceptance: `CI=true npm run build` passes with no warnings. The page uses the new fonts and the cream
+  background (screenshot at 1280 px).
+- Status: done (not committed)
+
+### 2. Pixel primitives
+- Change: new `src/components/pixel/PixelSprite.js` (grid + palette → SVG), `PixelBar.js` (a progress bar made of
+  blocks, like the reference's score bar), and a few sprites: network node, chip, avatar frame. New code;
+  nothing similar exists in the repo.
+- Acceptance: a unit test for `PixelSprite` (it makes one rect per filled cell, and it skips transparent cells).
+  `CI=true npm test` passes. The sprites look sharp at 1x and at 4x zoom.
+- Status: todo
+
+### 3. Hero
+- Change: rewrite `Hero.js`: the existing hero text, with the serif name and an italic accent, the pixel scene (D5) with hover tracking boxes, and pill links (GitHub,
+  LinkedIn, blog). Add a floating pill navigation (`Nav.js`) with anchors to the sections. It uses the existing
+  `react-scroll` dependency.
+- Acceptance: on hover (desktop) and on tap (mobile), an object shows its box. With `prefers-reduced-motion`,
+  the token pulse does not move. No horizontal scroll at 375 px.
+- Status: todo
+
+### 4. Projects
+- Change: give `PCard`, `LanguageRow`, `Badge` and `PButton` a new style: a white card with a soft shadow, a serif
+  title, plain monospace technology tags (no brand colors), and text links with an arrow. Remove the brand
+  color tables. Remove the debug `console.log` in `LanguageRow`, and change `class=` to `className=`.
+- Acceptance: all 6 project cards display the same content as on `master`. No React key warnings in the
+  console.
+- Status: todo
+
+### 5. Experience and publications
+- Change: `Background.js` becomes a list in the style of the reference card: a monospace date column, a serif
+  title, the body text in Inter. `Publications.js` gets the same row style. It is one shared row component,
+  not two copies.
+- Acceptance: all entries are shown and the links work. The layout is correct at 375 px and 1280 px.
+- Status: todo
+
+### 6. Contact, footer and clean-up
+- Change: `ContactMe.js` (a minimal footer with a small pixel sprite), delete the unused files (D4),
+  update `README.md` (stack and how to run it).
+- Acceptance: `CI=true npm run build` and `npm test` pass. The console has no errors. A Lighthouse
+  accessibility score of at least 95 on the local build.
+- Status: todo
+
+After each step, I show you the result in the browser before I start the next step. You decide when to
+commit, push and merge.

@@ -16,7 +16,7 @@ export default function Publications({ publications }) {
   return (
     <ol className="relative border-l dark:border-gray-700 mt-8">
       {publications.map((je) => (
-        <li className="mb-5 text-white">
+        <li className="mb-5">
           <PubEntry {...je} />
         </li>
       ))}

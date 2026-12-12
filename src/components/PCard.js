@@ -1,5 +1,4 @@
 import React from "react";
-import { COLORS } from "../utils/constants";
 import LanguageRow from "./LanguageRow";
 import PButton from "./PButton";
 
@@ -7,8 +6,7 @@ export default function PCard({ name, desc, languages, links }) {
   const subHeadingStyle = "uppercase font-bold text-slate-700 text-sm mb-4";
   return (
     <div
-      className="rounded-md shadow-lg"
-      style={{ backgroundColor: COLORS.white }}
+      className="rounded-md shadow-lg bg-white"
     >
       <div className="flex flex-col h-full justify-between leading-normal">
         <div className="p-4">

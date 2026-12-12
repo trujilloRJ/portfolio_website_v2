@@ -1,15 +1,10 @@
 import React from "react";
 
-export default function SectionHeader({ label, color }) {
+export default function SectionHeader({ label }) {
   return (
-    <div className="flex items-center space-x-4">
-      <div className="h-8 w-1" style={{ backgroundColor: color }} />
-      <div
-        className="font-bold text-slate-700 text-xl uppercase"
-        style={{ color: color }}
-      >
-        {label}
-      </div>
+    <div className="flex items-center gap-3">
+      <span className="h-2 w-2 bg-accent" aria-hidden="true" />
+      <h2 className="font-serif text-4xl md:text-5xl leading-none">{label}</h2>
     </div>
   );
 }
