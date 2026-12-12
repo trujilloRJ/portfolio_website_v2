@@ -3,8 +3,16 @@ export const HERO = {
   title: "Senior AI/ML Engineer",
   heading: "I make LLMs",
   headingAccent: "smaller, faster and cheaper",
-  intro:
-    "Senior AI/ML Engineer with 8 years of experience in machine learning. At Ora Computing I work on quantization (from PTQ to QAT), knowledge distillation and evaluation harnesses for compressed models on coding and agentic tasks. Before that, I built radar-based deep-learning perception for automotive hardware at Magna Electronics and completed a PhD in radar signal processing at Sapienza University of Rome.",
+  // Strings are plain text; objects are highlighted in the given color (sky, sage or apricot).
+  intro: [
+    "Senior AI/ML Engineer with 8 years of experience in machine learning. At Ora Computing I work on ",
+    { text: "quantization", color: "sky" },
+    " (from PTQ to QAT), ",
+    { text: "knowledge distillation", color: "sage" },
+    " and ",
+    { text: "evaluation harnesses", color: "apricot" },
+    " for compressed models on coding and agentic tasks. Before that, I built radar-based deep-learning perception for automotive hardware at Magna Electronics and completed a PhD in radar signal processing at Sapienza University of Rome.",
+  ],
   photo: "/trujillo.jpg",
 };
 
@@ -19,6 +27,7 @@ export const LINKS = [
 export const PROJECTS = [
   {
     name: "Optimizing YOLOv8 and SORT for Real-Time Automotive Perception",
+    topic: "perception",
     desc: "I optimized a full perception pipeline built on YOLOv8 and SORT, reaching 127 FPS with TensorRT and FP16 quantization.",
     languages: [
       {
@@ -39,6 +48,7 @@ export const PROJECTS = [
   },
   {
     name: "Road segmentation with U-Net from monocular camera",
+    topic: "perception",
     desc: "I trained a U-Net to find the drivable road in monocular images from the KITTI dataset, which is hard under changing light, shadows and road conditions. The post covers the architecture, the training strategy and how I chose the learning rate and loss function.",
     languages: [
       {
@@ -59,6 +69,7 @@ export const PROJECTS = [
   },
   {
     name: "Camera-based object tracking: An implementation of SORT algorithm",
+    topic: "perception",
     desc: "I implemented a SORT-based object tracker for a monocular automotive camera and tested it on the KITTI benchmark.",
     languages: [
       {
@@ -79,6 +90,7 @@ export const PROJECTS = [
   },
   {
     name: "Choosing the right filter for nonlinear state estimation: EKF vs. UKF",
+    topic: "estimation",
     desc: "I implemented Extended and Unscented Kalman Filters in Python and ran experiments to compare how they perform and where each one fits best.",
     languages: [
       {
@@ -99,6 +111,7 @@ export const PROJECTS = [
   },
   {
     name: "FMCW radar target classification",
+    topic: "radar",
     desc: "I built a CNN that classifies FMCW radar targets from the cells around them in the range-Doppler map, and compared several architectures to keep the model lightweight.",
     languages: [
       {
@@ -162,6 +175,7 @@ export const PROJECTS = [
 export const BACKGROUND = [
   {
     time: "November 2026 - Present",
+    current: true,
     title: "Senior AI/ML Engineer - Quantization and Training",
     location: "Ora Computing, Munich, Germany",
     description:

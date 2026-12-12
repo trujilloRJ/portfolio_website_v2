@@ -19,7 +19,7 @@ npm run build    # production build in build/
 
 - `src/content.js`: the content: hero text, links, projects, experience, publications and the contact email.
   Change content here, not in the components.
-- `tailwind.config.js`: design tokens (colors `cream`, `ink`, `accent`; fonts `serif`, `sans`, `mono`; shadows).
+- `tailwind.config.js`: design tokens (colors `cream`, `ink`, `accent` and the soft accents `sky`, `sage`, `apricot`; fonts `serif`, `sans`, `mono`; shadows).
   Components use these tokens, not hex values.
 - `src/components/`: page sections. `Entry.js` is the row layout that Experience and Publications share,
   and `IconLink.js` is the link pill for every external link.
