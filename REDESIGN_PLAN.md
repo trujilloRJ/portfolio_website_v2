@@ -50,11 +50,14 @@ What we do not copy: their illustrations, brand, logo or text. We draw our own a
 
 ### 2. Pixel primitives
 - Change: new `src/components/pixel/PixelSprite.js` (grid + palette → SVG), `PixelBar.js` (a progress bar made of
-  blocks, like the reference's score bar), and a few sprites: network node, chip, avatar frame. New code;
-  nothing similar exists in the repo.
-- Acceptance: a unit test for `PixelSprite` (it makes one rect per filled cell, and it skips transparent cells).
-  `CI=true npm test` passes. The sprites look sharp at 1x and at 4x zoom.
-- Status: todo
+  blocks, like the reference's score bar, drawn with `PixelSprite`), `sprites.js` (network node, active node,
+  chip) and `PixelAvatar.js` (shows the photo as pixel art). New code; nothing similar exists in the repo.
+  Palettes map characters to Tailwind `fill-*` classes, so no hex values are in the components (D2).
+- Deviation: `PixelAvatar` replaces the planned avatar-frame sprite. A pixelated photo is closer to the
+  reference's avatar than a frame around a sharp photo.
+- Acceptance: unit tests for `PixelSprite` and `PixelBar`. `CI=true npx react-scripts test --watchAll=false`
+  passes. The sprites look sharp at 1x and at 4x zoom.
+- Status: done (not committed)
 
 ### 3. Hero
 - Change: rewrite `Hero.js`: the existing hero text, with the serif name and an italic accent, the pixel scene (D5) with hover tracking boxes, and pill links (GitHub,
