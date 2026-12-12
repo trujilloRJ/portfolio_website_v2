@@ -13,7 +13,9 @@ export const HERO = {
     { text: "evaluation harnesses", color: "apricot" },
     " for compressed models on coding and agentic tasks. Before that, I built radar-based deep-learning perception for automotive hardware at Magna Electronics and completed a PhD in radar signal processing at Sapienza University of Rome.",
   ],
-  photo: "/javier.jpg",
+  // The header shows `photo` and switches to `photoHover` while the pointer is over it.
+  photo: "/javier-riso.png",
+  photoHover: "/javier-duotone.jpg",
 };
 
 export const EMAIL = "trujillorodriguezjavier@gmail.com";
