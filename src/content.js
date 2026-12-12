@@ -165,42 +165,42 @@ export const BACKGROUND = [
     title: "Senior AI/ML Engineer - Quantization and Training",
     location: "Ora Computing, Munich, Germany",
     description:
-      "Compressed LLMs and the methods behind them, to cut inference cost without losing quality. Quantization: trellis-coded quantization with incoherent processing, floating-point and GGUF formats (uniform and mixed-precision), and a training and distillation framework that recovers accuracy at low bit-widths without full fine-tuning. Post-training: on-policy self-distillation that compresses reasoning traces, so models reason more concisely and cost less to run, on distributed training architectures that use GPUs efficiently. Evaluation: a benchmark framework for coding and agentic tasks that checks every compressed model against its baseline.",
+      "I build compressed LLMs that are cheaper to run without losing quality. On the quantization side, I work on trellis-coded quantization, floating-point and GGUF formats, and a distillation framework that recovers accuracy at low bit-widths without full fine-tuning. I also use on-policy self-distillation to teach models to reason more concisely, and I built the benchmark suite that checks every compressed model against its baseline on coding and agentic tasks.",
   },
   {
     time: "April 2023 - November 2026",
-    title: "Senior Engineer - Perception and Tracking",
+    title: "Senior Engineer - Automotive Perception and Tracking",
     location: "Magna Electronics GmbH, Munich, Germany",
     description:
-      "Full development lifecycle of production-grade radar and LiDAR perception stacks, from prototyping advanced tracking and segmentation algorithms to deploying them on resource-constrained embedded hardware. By implementing a mix of classical estimation filters and deep learning models, delivering high-performance solutions for object detection, free space estimation, and automated labeling.",
+      "I developed production-grade radar and LiDAR perception stacks, from prototyping tracking and segmentation algorithms to deploying them on resource-constrained embedded hardware. I combined classical estimation filters with deep learning models for object detection, free-space estimation and automated labeling, and worked closely with the signal processing team to improve detection quality.",
   },
   {
     time: "June 2025 - April 2026",
     title: "Senior AI Consultant (Freelance)",
     location: "Aqmen AI, Remote",
     description:
-      "Development of an agentic AI application that automates complex market sizing tasks for business analysts. A production-ready RAG system in Python with LangChain and LangGraph that ingests and queries knowledge bases from PDF and Excel files, and an evaluation pipeline in LangSmith that tests prompts, monitors agent behavior and improves performance in production.",
+      "I helped build an agentic AI application that automates complex market sizing tasks for business analysts. I engineered its production RAG system in Python with LangChain and LangGraph, which ingests and queries knowledge bases from PDF and Excel files, and set up an evaluation pipeline in LangSmith to test prompts, monitor agent behavior and keep improving it in production.",
   },
   {
     time: "November 2019 - March 2023",
     title: "Ph.D. in Radar & Remote Sensing",
     location: "Sapienza University of Rome, Rome, Italy",
     description:
-      "The research is focused on the study and efficient implementation of advanced passive radar signal processing algorithms.",
+      "I researched advanced passive radar signal processing algorithms and how to implement them efficiently.",
   },
   {
     time: "January 2019 - November 2019",
     title: "Data Scientist",
     location: "Telefonica Argentina, Buenos Aires, Argentina",
     description:
-      "Resort in marketing analytics and machine learning tools to perform customer segmentation. Development of predictive models to reduce customer churn.",
+      "I used marketing analytics and machine learning for customer segmentation, and built predictive models to reduce customer churn.",
   },
   {
     time: "August 2015 - December 2018",
     title: "B.Sc Telecommunications Engineering",
     location: "Balseiro Institute, Bariloche, Argentina",
     description:
-      "A renowned Argentinian science institute that grants full scholarships to all its students and requires taking a competitive admission exam.",
+      "I studied at a renowned Argentinian science institute that admits students through a competitive exam and gives every student a full scholarship.",
   },
 ];
 
