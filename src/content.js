@@ -8,6 +8,8 @@ export const HERO = {
   photo: "/trujillo.jpg",
 };
 
+export const EMAIL = "trujillorodriguezjavier@gmail.com";
+
 export const LINKS = [
   { type: "github", url: "https://github.com/trujilloRJ" },
   { type: "linkedin", url: "https://www.linkedin.com/in/javier-trujillo-rodriguez/" },

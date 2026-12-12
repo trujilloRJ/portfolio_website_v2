@@ -5,7 +5,7 @@ module.exports = {
     extend: {
       colors: {
         cream: { DEFAULT: "#F6EEE7", deep: "#EEE1D6" },
-        ink: { DEFAULT: "#1F1B18", muted: "#6B625B", faint: "#A39A92" },
+        ink: { DEFAULT: "#1F1B18", muted: "#6B625B", faint: "#7A7069" },
         accent: { DEFAULT: "#E8552D", soft: "#F4B49E" },
       },
       fontFamily: {

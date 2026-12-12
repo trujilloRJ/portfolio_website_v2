@@ -29,6 +29,7 @@ function App() {
         <Publications publications={PUBLICATIONS} />
       </Section>
       <Section id="contact">
+        <SectionHeader label="Contact" />
         <ContactMe />
       </Section>
     </main>

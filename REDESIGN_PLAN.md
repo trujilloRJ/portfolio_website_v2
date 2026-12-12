@@ -81,15 +81,18 @@ What we do not copy: their illustrations, brand, logo or text. We draw our own a
   `Publications.js` both use it. Experience rows show the dates; publication rows show a number (01, 02, ...).
 - Acceptance: a unit test for `EntryRow` (title is a link only with `href`). All 5 experience and 6 publication
   entries are shown, and the publication links work. The layout is correct at 375 px and 1280 px.
-- Status: done (not committed)
+- Status: done (d1f259b)
 
 ### 6. Contact, footer and clean-up
-- Change: `ContactMe.js` (a minimal footer with a small pixel sprite, links from `LINKS` and `IconLink`),
-  delete the unused files (D4), remove `react-scroll`,
-  update `README.md` (stack and how to run it).
-- Acceptance: `CI=true npm run build` and `npm test` pass. The console has no errors. A Lighthouse
-  accessibility score of at least 95 on the local build.
-- Status: todo
+- Change: `ContactMe.js` (the email as a `mailto:` link and the `LINKS` pills in a white card, and a footer with the
+  chip sprite). Section titles use Inter semibold; the serif is only in the hero heading. Deleted the unused
+  `src/components/SVG/*`, `foto_02.jpeg`, `python.png`, `js.png` and `PixelBar` (D4), and removed `react-scroll`.
+  `README.md` states the stack, how to run it and where content and tokens are. `ink-faint` is darker, so the
+  labels pass WCAG AA contrast on white cards (4.8:1).
+- Deviation: no Lighthouse score; this Mac has no Chrome. Instead: contrast of every text color computed by hand,
+  and a check in the browser for one `h1`, heading order, alt text and link names.
+- Acceptance: `CI=true npm run build` and the tests pass. The console has no errors. No horizontal scroll at 375 px.
+- Status: done (see git log)
 
 After each step, I show you the result in the browser before I start the next step. You decide when to
 commit, push and merge.
