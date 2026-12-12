@@ -16,7 +16,7 @@ export const LINKS = [
 
 export const PROJECTS = [
   {
-    name: "⚙️ Optimizing YOLOv8 and SORT for Real-Time Automotive Perception",
+    name: "Optimizing YOLOv8 and SORT for Real-Time Automotive Perception",
     desc: "A deep dive into optimizing a full-stack perception engine using YOLOv8 and SORT, achieving 127 FPS through TensorRT and FP16 quantization.",
     languages: [
       {
@@ -36,7 +36,7 @@ export const PROJECTS = [
     ],
   },
   {
-    name: "🛤️ Road segmentation with U-Net from monocular camera",
+    name: "Road segmentation with U-Net from monocular camera",
     desc: "This post explores road segmentation using a U-Net architecture trained on monocular images from the KITTI dataset. The task focuses on identifying drivable areas from RGB inputs, a challenge due to lighting, shadows, and variable road conditions. I detail the model architecture, training strategies, and key hyperparameters such as learning rate selection and loss functions.",
     languages: [
       {
@@ -56,7 +56,7 @@ export const PROJECTS = [
     ],
   },
   {
-    name: "🤖 Camera-based object tracking: An implementation of SORT algorithm",
+    name: "Camera-based object tracking: An implementation of SORT algorithm",
     desc: "A SORT-based object tracking framework for monocular camera sensors in an automotive environment. Tested against KITTI benchmark.",
     languages: [
       {
@@ -76,7 +76,7 @@ export const PROJECTS = [
     ],
   },
   {
-    name: "🚀 Choosing the right filter for nonlinear state estimation: EKF vs. UKF",
+    name: "Choosing the right filter for nonlinear state estimation: EKF vs. UKF",
     desc: "Design and implementation of Extended and Unscented Kalman Filters in Python using numpy and scipy. Experiment to evaluate their performance and scope.",
     languages: [
       {
@@ -96,7 +96,7 @@ export const PROJECTS = [
     ],
   },
   {
-    name: "📡 FMCW radar target classification",
+    name: "FMCW radar target classification",
     desc: "A CNN that classifies FMCW radar targets based on the surrounding cells of the range-Doppler map. Several network architectures were tested with special attention to model size and number of parameters to provide a lightweight solution.",
     languages: [
       {
@@ -116,7 +116,7 @@ export const PROJECTS = [
     ],
   },
   // {
-  //   name: "🎥 Movie Recommender",
+  //   name: "Movie Recommender",
   //   desc: "A content-based recommendation system for movies. It uses the movie genre, synopsis and casting to recommend similar movies by resorting on word vector models. The database contains around 10K movies produced after 1970 for the user to select.",
   //   languages: [
   //     {
@@ -140,7 +140,7 @@ export const PROJECTS = [
   //   ],
   // },
   {
-    name: "👾 Corona Stats",
+    name: "Corona Stats",
     desc: "A dashboard-like website that provides statistics about the world COVID-19 pandemic situation. With daily updates, the website allows quick access to your country's data using IP recognition as well as a comparison between multiple countries.",
     languages: [
       {
@@ -164,7 +164,7 @@ export const PROJECTS = [
     ],
   },
   // {
-  //   name: "🍔 Cambrer",
+  //   name: "Cambrer",
   //   desc: "A web application designed to facilitate a restaurant's daily operations. Focused on the Argentinian market, it includes many features such as a digital menu accessible by QR scansion, table monitoring, and order status. The code cannot be shared due to legal issues.",
   //   languages: [
   //     {

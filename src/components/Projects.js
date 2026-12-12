@@ -3,9 +3,9 @@ import PCard from "./PCard";
 
 export default function Projects({ projects }) {
   return (
-    <div className="py-8 grid grid-cols-1 gap-3 md:grid-cols-2">
-      {projects.map((proj) => (
-        <PCard {...proj} />
+    <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
+      {projects.map((project) => (
+        <PCard key={project.name} {...project} />
       ))}
     </div>
   );

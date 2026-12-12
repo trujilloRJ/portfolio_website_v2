@@ -1,39 +1,24 @@
 import React from "react";
+import IconLink from "./IconLink";
 import LanguageRow from "./LanguageRow";
-import PButton from "./PButton";
 
 export default function PCard({ name, desc, languages, links }) {
-  const subHeadingStyle = "uppercase font-bold text-slate-700 text-sm mb-4";
   return (
-    <div
-      className="rounded-md shadow-lg bg-white"
-    >
-      <div className="flex flex-col h-full justify-between leading-normal">
-        <div className="p-4">
-          <div className="text-gray-900 font-bold text-xl mb-2">{name}</div>
-          <p className="text-gray-700 text-base">{desc}</p>
-        </div>
+    <article className="flex flex-col rounded-2xl bg-white p-6 shadow-card">
+      <h3 className="text-lg font-semibold leading-snug">{name}</h3>
+      <p className="mt-3 text-ink-muted">{desc}</p>
 
-        <div className="p-4">
-          <div className={subHeadingStyle}>Technologies</div>
-          <div className="flex flex-col space-y-4">
-            {languages.map((lang) => (
-              <LanguageRow language={lang} />
-            ))}
-          </div>
-        </div>
-
-        <div className="bg-gray-500 mt-6 p-4 rounded-md">
-          <div className={subHeadingStyle} style={{ color: "#eee" }}>
-            Links
-          </div>
-          <div className="flex space-x-4">
-            {links.map((link) => (
-              <PButton link={link} />
-            ))}
-          </div>
-        </div>
+      <div className="mt-6 space-y-2 border-t border-ink/10 pt-4">
+        {languages.map((language) => (
+          <LanguageRow key={language.name} language={language} />
+        ))}
       </div>
-    </div>
+
+      <div className="mt-auto flex flex-wrap gap-2 pt-6">
+        {links.map((link) => (
+          <IconLink key={link.type} {...link} />
+        ))}
+      </div>
+    </article>
   );
 }

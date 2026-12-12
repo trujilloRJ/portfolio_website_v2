@@ -30,10 +30,9 @@ What we do not copy: their illustrations, brand, logo or text. We draw our own a
 - D4: The redesign gives new styles to the existing components. It does not add new components for the same
   purpose. Delete the unused `src/components/SVG/*` and the unused `foto_02.jpeg`, `Badge` colors and
   `PButton` styles that the new look replaces.
-- D5: The hero art is a simple AI scene that we draw as code (D3): a small pixel neural network. A token pulse
-  moves from layer to layer, and the output shows a predicted token with its probability. When you hover over a
-  node, it shows a thin box with a label (`layer 2 · unit 4`). This is the same interaction as the reference.
-  The scene is deliberately simple, because the content will change later.
+- D5: The hero has no illustration for now. The neural-network scene (pixel network, moving pulse, hover tooltips)
+  is in `git stash` "hero neural-network scene"; its node sprites are in commit `f4fce39`. We design the hero art
+  after the content work.
 - D6: Light theme only. Dark mode can come after the content work.
 - D7: Use a monospace font for labels and dates, and no pixel font. Pixels are only in the graphics.
 - D8: Move the content arrays (`PROJECTS`, `BACKGROUND`, `PUBLICATIONS`) from `App.js` to `src/content.js`.
@@ -46,7 +45,7 @@ What we do not copy: their illustrations, brand, logo or text. We draw our own a
   `src/components/Section.js` (spacing). Extend the existing config. Remove `utils/constants.js`.
 - Acceptance: `CI=true npm run build` passes with no warnings. The page uses the new fonts and the cream
   background (screenshot at 1280 px).
-- Status: done (not committed)
+- Status: done (6fdb013)
 
 ### 2. Pixel primitives
 - Change: new `src/components/pixel/PixelSprite.js` (grid + palette → SVG), `PixelBar.js` (a progress bar made of
@@ -57,23 +56,24 @@ What we do not copy: their illustrations, brand, logo or text. We draw our own a
   reference's avatar than a frame around a sharp photo.
 - Acceptance: unit tests for `PixelSprite` and `PixelBar`. `CI=true npx react-scripts test --watchAll=false`
   passes. The sprites look sharp at 1x and at 4x zoom.
-- Status: done (not committed)
+- Status: done (f4fce39)
 
 ### 3. Hero
-- Change: rewrite `Hero.js`: the existing hero text, with the serif name and an italic accent, the pixel scene (D5) with hover tracking boxes, and pill links (GitHub,
-  LinkedIn, blog). Add a floating pill navigation (`Nav.js`) with anchors to the sections. It uses the existing
-  `react-scroll` dependency.
-- Acceptance: on hover (desktop) and on tap (mobile), an object shows its box. With `prefers-reduced-motion`,
-  the token pulse does not move. No horizontal scroll at 375 px.
-- Status: todo
+- Change: rewrite `Hero.js`: pixel avatar, name, the existing hero text with an italic accent and link pills.
+  New `Nav.js` (floating pill with section anchors) and `IconLink.js` (one link pill for every link type).
+  Hero text and links are in `src/content.js`.
+- Deviation: native CSS smooth scrolling (`scroll-behavior`, only without reduced motion) and `#id` anchors replace
+  `react-scroll`. The platform does this without a dependency. Step 6 removes `react-scroll` from `package.json`.
+- Acceptance: the nav links land each section below the nav bar. No horizontal scroll at 375 px.
+- Status: done (not committed)
 
 ### 4. Projects
-- Change: give `PCard`, `LanguageRow`, `Badge` and `PButton` a new style: a white card with a soft shadow, a serif
-  title, plain monospace technology tags (no brand colors), and text links with an arrow. Remove the brand
-  color tables. Remove the debug `console.log` in `LanguageRow`, and change `class=` to `className=`.
+- Change: give `PCard`, `LanguageRow` and `Badge` a new style: a white card with a soft shadow, an Inter
+  semibold title, plain monospace technology tags (no brand colors). The project names have no emoji. Project links use `IconLink` from step 3, and
+  `PButton` is deleted. Remove the brand color tables. Remove the debug `console.log` in `LanguageRow`, and change `class=` to `className=`.
 - Acceptance: all 6 project cards display the same content as on `master`. No React key warnings in the
   console.
-- Status: todo
+- Status: done (not committed)
 
 ### 5. Experience and publications
 - Change: `Background.js` becomes a list in the style of the reference card: a monospace date column, a serif
@@ -83,7 +83,8 @@ What we do not copy: their illustrations, brand, logo or text. We draw our own a
 - Status: todo
 
 ### 6. Contact, footer and clean-up
-- Change: `ContactMe.js` (a minimal footer with a small pixel sprite), delete the unused files (D4),
+- Change: `ContactMe.js` (a minimal footer with a small pixel sprite, links from `LINKS` and `IconLink`),
+  delete the unused files (D4), remove `react-scroll`,
   update `README.md` (stack and how to run it).
 - Acceptance: `CI=true npm run build` and `npm test` pass. The console has no errors. A Lighthouse
   accessibility score of at least 95 on the local build.
