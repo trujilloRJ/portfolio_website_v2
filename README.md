@@ -23,5 +23,4 @@ npm run build    # production build in build/
   Components use these tokens, not hex values.
 - `src/components/`: page sections. `Entry.js` is the row layout that Experience and Publications share,
   and `IconLink.js` is the link pill for every external link.
-- `src/components/pixel/`: pixel art. `PixelSprite` draws a sprite from a character grid (`sprites.js`),
-  and `PixelAvatar` shows a photo as pixel art.
+- `src/components/pixel/`: pixel art. `PixelSprite` draws a sprite from a character grid (`sprites.js`).

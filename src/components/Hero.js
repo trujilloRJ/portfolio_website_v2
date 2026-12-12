@@ -2,19 +2,17 @@ import React from "react";
 import { HERO, LINKS } from "../content";
 import Highlight from "./Highlight";
 import IconLink from "./IconLink";
-import PixelAvatar from "./pixel/PixelAvatar";
 
 export default function Hero() {
   return (
     <div className="pt-10 text-center">
       <div className="flex flex-col items-center gap-3">
-        <PixelAvatar
+        <img
           src={process.env.PUBLIC_URL + HERO.photo}
           alt={HERO.name}
-          resolution={24}
-          focus={[0.47, 0.38]}
-          zoom={2.2}
-          className="h-20 w-20 border-2 border-ink shadow-pixel"
+          width={112}
+          height={112}
+          className="h-28 w-28 border-2 border-ink object-cover shadow-pixel"
         />
         <div>
           <div className="font-medium">{HERO.name}</div>
