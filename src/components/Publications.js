@@ -1,25 +1,20 @@
 import React from "react";
-
-const PubEntry = ({ title, authors, publisher, link }) => {
-  return (
-    <>
-      <a href={link} target="#">
-        <div className="text-lg underline">{title}</div>
-        <div className="text-xs italic">{authors}</div>
-        <div className="text-xs">{publisher}</div>
-      </a>
-    </>
-  );
-};
+import { EntryList, EntryRow } from "./Entry";
 
 export default function Publications({ publications }) {
   return (
-    <ol className="relative border-l dark:border-gray-700 mt-8">
-      {publications.map((je) => (
-        <li className="mb-5">
-          <PubEntry {...je} />
-        </li>
+    <EntryList>
+      {publications.map(({ title, authors, publisher, link }, i) => (
+        <EntryRow
+          key={link}
+          label={String(i + 1).padStart(2, "0")}
+          title={title}
+          subtitle={authors}
+          href={link}
+        >
+          <span className="text-sm">{publisher}</span>
+        </EntryRow>
       ))}
-    </ol>
+    </EntryList>
   );
 }

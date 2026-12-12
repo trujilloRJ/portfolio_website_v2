@@ -65,7 +65,7 @@ What we do not copy: their illustrations, brand, logo or text. We draw our own a
 - Deviation: native CSS smooth scrolling (`scroll-behavior`, only without reduced motion) and `#id` anchors replace
   `react-scroll`. The platform does this without a dependency. Step 6 removes `react-scroll` from `package.json`.
 - Acceptance: the nav links land each section below the nav bar. No horizontal scroll at 375 px.
-- Status: done (not committed)
+- Status: done (5d63cb4)
 
 ### 4. Projects
 - Change: give `PCard`, `LanguageRow` and `Badge` a new style: a white card with a soft shadow, an Inter
@@ -73,14 +73,15 @@ What we do not copy: their illustrations, brand, logo or text. We draw our own a
   `PButton` is deleted. Remove the brand color tables. Remove the debug `console.log` in `LanguageRow`, and change `class=` to `className=`.
 - Acceptance: all 6 project cards display the same content as on `master`. No React key warnings in the
   console.
-- Status: done (not committed)
+- Status: done (35d0e07)
 
 ### 5. Experience and publications
-- Change: `Background.js` becomes a list in the style of the reference card: a monospace date column, a serif
-  title, the body text in Inter. `Publications.js` gets the same row style. It is one shared row component,
-  not two copies.
-- Acceptance: all entries are shown and the links work. The layout is correct at 375 px and 1280 px.
-- Status: todo
+- Change: new `Entry.js` (`EntryList`, a white card with dividers, and `EntryRow`: a monospace label column, an
+  Inter title, a subtitle and body text; the title links out when given `href`). `Background.js` and
+  `Publications.js` both use it. Experience rows show the dates; publication rows show a number (01, 02, ...).
+- Acceptance: a unit test for `EntryRow` (title is a link only with `href`). All 5 experience and 6 publication
+  entries are shown, and the publication links work. The layout is correct at 375 px and 1280 px.
+- Status: done (not committed)
 
 ### 6. Contact, footer and clean-up
 - Change: `ContactMe.js` (a minimal footer with a small pixel sprite, links from `LINKS` and `IconLink`),
