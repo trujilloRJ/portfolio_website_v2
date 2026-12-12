@@ -25,7 +25,8 @@ export default function ContactMe() {
 
       <footer className="mt-16 flex items-center justify-center gap-3 font-mono text-xs uppercase tracking-widest text-ink-muted">
         <PixelSprite {...CHIP} className="h-5 w-5" />
-        <span>
+        {/* The prerendered HTML holds the build year; the browser may show a later one. */}
+        <span suppressHydrationWarning>
           {HERO.name} · {new Date().getFullYear()}
         </span>
       </footer>
