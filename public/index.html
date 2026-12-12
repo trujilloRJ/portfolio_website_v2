@@ -4,28 +4,38 @@
     <meta charset="utf-8" />
     <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
+    <meta name="theme-color" content="#F6EEE7" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
       <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="A collection of data science and web development projects by Javier Trujillo."
+      content="Javier Trujillo, Senior AI/ML Engineer. Compressing and training LLMs to make them smaller, faster and cheaper to run."
     />
-    <title>Javier Trujillo | Portfolio Website</title>
-    <!-- Cannonical Tag -->
-    <link rel="canonical" href="https://www.trujilloportfolio.dev" />
-    <!-- Social Meta Tags -->
+    <title>Javier Trujillo | AI/ML Engineer</title>
+    <link rel="canonical" href="https://trujilloportfolio.dev/" />
+    <!-- Link previews: Open Graph (LinkedIn, Slack, WhatsApp) and X -->
     <meta property="og:site_name" content="trujilloportfolio.dev" />
-    <meta property="og:title" content="Javier Trujillo | Portfolio Website" />
+    <meta property="og:title" content="Javier Trujillo | AI/ML Engineer" />
     <meta
       property="og:description"
-      content="A collection of data science and web development projects by Javier Trujillo."
+      content="Javier Trujillo, Senior AI/ML Engineer. Compressing and training LLMs to make them smaller, faster and cheaper to run."
     />
     <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://trujilloportfolio.dev/" />
+    <meta property="og:image" content="https://trujilloportfolio.dev/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta
-      property="og:image"
-      content="%PUBLIC_URL%/logo.png"
+      property="og:image:alt"
+      content="Javier Trujillo, Senior AI/ML Engineer: I make LLMs smaller, faster and cheaper"
     />
-    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/apple-touch-icon.png" />
     <!--
       manifest.json provides metadata used when your web app is installed on a
       user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
@@ -40,23 +50,32 @@
       work correctly both with client-side routing and a non-root public URL.
       Learn how to configure a non-root public URL by running `npm run build`.
     -->
-    <script type="application/ld+json" defer>
+    <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Javier Trujillo",
-        "affiliation": {
+        "jobTitle": "Senior AI/ML Engineer",
+        "description": "Senior AI/ML Engineer compressing and training LLMs: quantization, knowledge distillation and evaluation.",
+        "url": "https://trujilloportfolio.dev/",
+        "image": "https://trujilloportfolio.dev/javier-duotone.jpg",
+        "worksFor": {
           "@type": "Organization",
-          "name": "Sapienza University of Rome"
-        }
-        "alumniOf":{
-          "@type": "CollegeOrUniversity",
-          "name": "Instituto Balseiro",
-          "sameAs": "https://www.ib.edu.ar"
+          "name": "Ora Computing"
         },
-        "jobTitle": "ML Engineer",
-        "url": "https://trujilloportfolio.dev",
-        "sameAs":[
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Sapienza University of Rome"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Instituto Balseiro",
+            "sameAs": "https://www.ib.edu.ar"
+          }
+        ],
+        "knowsAbout": ["Large language models", "Quantization", "Knowledge distillation", "Machine learning"],
+        "sameAs": [
           "https://github.com/trujilloRJ",
           "https://www.linkedin.com/in/javier-trujillo-rodriguez/"
         ]

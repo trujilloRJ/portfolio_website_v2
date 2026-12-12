@@ -1,9 +1,9 @@
 import React from "react";
 
-export default function Section({ styles, children }) {
+export default function Section({ id, children }) {
   return (
-    <div className={styles}>
-      <div className="max-w-screen-lg mx-auto py-8">{children}</div>
-    </div>
+    <section id={id} className="scroll-mt-16 px-6">
+      <div className="max-w-screen-lg mx-auto py-16 md:py-24">{children}</div>
+    </section>
   );
 }

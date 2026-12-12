@@ -1,27 +1,36 @@
 import React from "react";
+import { EntryList, EntryRow } from "./Entry";
 
-const ExperienceEntry = ({ time, title, location, description }) => {
+function NowLabel({ time }) {
   return (
     <>
-      <div className="absolute w-3 h-3 bg-gray-200 rounded-full mt-1.5 -left-1.5 dark:border-gray-900 dark:bg-gray-700"></div>
-      <time className="mb-1 text-sm font-normal leading-none text-gray-600">
-        {time}
-      </time>
-      <h3 className="text-lg font-bold text-gray-900">{title}</h3>
-      <p className="mb-2 text-base font-normal text-gray-600">{description}</p>
-      <p className="mb-4 text-sm italic text-gray-600">{location}</p>
+      <span className="mb-2 flex items-center gap-2 text-accent-soft">
+        <span className="h-2 w-2 bg-accent motion-safe:animate-blink" aria-hidden="true" />
+        Now
+      </span>
+      {time}
     </>
   );
-};
+}
 
+const toRow = ({ time, title, location, description }, extra = {}) => (
+  <EntryRow key={`${time}-${title}`} label={time} title={title} subtitle={location} {...extra}>
+    {description}
+  </EntryRow>
+);
+
+// The current role is shown first in its own dark card; past roles follow in a list.
 export default function Background({ background }) {
+  const current = background.filter((entry) => entry.current);
+  const past = background.filter((entry) => !entry.current);
   return (
-    <ol className="relative border-l dark:border-gray-700 mt-8">
-      {background.map((je) => (
-        <li className="mb-10 ml-4">
-          <ExperienceEntry {...je} />
-        </li>
-      ))}
-    </ol>
+    <div className="mt-10 space-y-6">
+      {current.length > 0 && (
+        <ol className="rounded-2xl bg-ink px-6 shadow-card">
+          {current.map((entry) => toRow(entry, { tone: "dark", label: <NowLabel time={entry.time} /> }))}
+        </ol>
+      )}
+      <EntryList>{past.map((entry) => toRow(entry))}</EntryList>
+    </div>
   );
 }

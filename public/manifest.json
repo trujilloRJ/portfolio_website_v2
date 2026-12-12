@@ -1,6 +1,6 @@
 {
-  "short_name": "Javier Trujillo Portfolio",
-  "name": "Javier Trujillo Portfolio",
+  "short_name": "Javier Trujillo",
+  "name": "Javier Trujillo | AI/ML Engineer",
   "icons": [
     {
       "src": "favicon.ico",
@@ -8,13 +8,18 @@
       "type": "image/x-icon"
     },
     {
-      "src": "logo.png",
+      "src": "logo192.png",
       "type": "image/png",
-      "sizes": "any"
+      "sizes": "192x192"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512"
     }
   ],
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#000000",
-  "background_color": "#ffffff"
+  "theme_color": "#F6EEE7",
+  "background_color": "#F6EEE7"
 }
