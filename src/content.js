@@ -19,7 +19,7 @@ export const LINKS = [
 export const PROJECTS = [
   {
     name: "Optimizing YOLOv8 and SORT for Real-Time Automotive Perception",
-    desc: "A deep dive into optimizing a full-stack perception engine using YOLOv8 and SORT, achieving 127 FPS through TensorRT and FP16 quantization.",
+    desc: "I optimized a full perception pipeline built on YOLOv8 and SORT, reaching 127 FPS with TensorRT and FP16 quantization.",
     languages: [
       {
         name: "python",
@@ -39,7 +39,7 @@ export const PROJECTS = [
   },
   {
     name: "Road segmentation with U-Net from monocular camera",
-    desc: "This post explores road segmentation using a U-Net architecture trained on monocular images from the KITTI dataset. The task focuses on identifying drivable areas from RGB inputs, a challenge due to lighting, shadows, and variable road conditions. I detail the model architecture, training strategies, and key hyperparameters such as learning rate selection and loss functions.",
+    desc: "I trained a U-Net to find the drivable road in monocular images from the KITTI dataset, which is hard under changing light, shadows and road conditions. The post covers the architecture, the training strategy and how I chose the learning rate and loss function.",
     languages: [
       {
         name: "python",
@@ -59,7 +59,7 @@ export const PROJECTS = [
   },
   {
     name: "Camera-based object tracking: An implementation of SORT algorithm",
-    desc: "A SORT-based object tracking framework for monocular camera sensors in an automotive environment. Tested against KITTI benchmark.",
+    desc: "I implemented a SORT-based object tracker for a monocular automotive camera and tested it on the KITTI benchmark.",
     languages: [
       {
         name: "python",
@@ -79,7 +79,7 @@ export const PROJECTS = [
   },
   {
     name: "Choosing the right filter for nonlinear state estimation: EKF vs. UKF",
-    desc: "Design and implementation of Extended and Unscented Kalman Filters in Python using numpy and scipy. Experiment to evaluate their performance and scope.",
+    desc: "I implemented Extended and Unscented Kalman Filters in Python and ran experiments to compare how they perform and where each one fits best.",
     languages: [
       {
         name: "python",
@@ -99,7 +99,7 @@ export const PROJECTS = [
   },
   {
     name: "FMCW radar target classification",
-    desc: "A CNN that classifies FMCW radar targets based on the surrounding cells of the range-Doppler map. Several network architectures were tested with special attention to model size and number of parameters to provide a lightweight solution.",
+    desc: "I built a CNN that classifies FMCW radar targets from the cells around them in the range-Doppler map, and compared several architectures to keep the model lightweight.",
     languages: [
       {
         name: "python",
